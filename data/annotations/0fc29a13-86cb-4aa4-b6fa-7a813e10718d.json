@@ -1,5 +1,5802 @@
 {
-  "annotations": [],
+  "annotations": [
+    {
+      "start_time": 13,
+      "end_time": 16,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "con lucha como freco."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "lucha"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "fragmento-incompleto"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "conflicto-laboral"
+        }
+      ],
+      "uuid": "e5f1e717-4bb8-4d4f-8b1c-6ae15fc3e339"
+    },
+    {
+      "start_time": 15,
+      "end_time": 22,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Estos obreros enfermos de la empresa monopÃ³lica INSUD, consiguieron un pequeÃ±o gran triunfo."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "triunfo-obrero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "empresa-monopolica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "narracion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "INSUD"
+        }
+      ],
+      "uuid": "1b96452d-600a-4e40-bc7c-8dd83a93328a"
+    },
+    {
+      "start_time": 21,
+      "end_time": 26,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Y dos dÃ­as de olla popular, de mÃ¡s de tres meses en conflicto."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "olla-popular"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "duracion-del-conflicto"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "conflicto-laboral"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "dos dias"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "tres meses"
+        }
+      ],
+      "uuid": "3784dbf7-537c-4973-aafa-af697aa76f84"
+    },
+    {
+      "start_time": 26,
+      "end_time": 43,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Y el mismo dÃ­a en que los obreros se movilizaron al Congreso, la empresa decidiÃ³ pagar las seis quincenas adeudadas y reconocer la existencia de Saturnismo, intoxicaciÃ³n de plomo en la sangre, tantas veces negadas por la misma patronal asesina."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "movilizacion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "quincenas-adeudadas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "reconocimiento-de-la-enfermedad"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Congreso"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "seis quincenas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Saturnismo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "plomo"
+        }
+      ],
+      "uuid": "3df7826d-2901-4700-9997-ab9561ece5f5"
+    },
+    {
+      "start_time": 43,
+      "end_time": 48,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "El Saturnismo es una enfermedad grave que va matando lentamente."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "Saturnismo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "enfermedad-grave"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "intoxicacion-por-plomo"
+        }
+      ],
+      "uuid": "e8d89c28-5f23-40ac-8687-663b5d18e631"
+    },
+    {
+      "start_time": 48,
+      "end_time": 54,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "De 81 obreros analizados, 79 estaban intoxicados con plomo en la sangre."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "datos-medicos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "analisis-de-sangre"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "intoxicacion-masiva"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "81 obreros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "79 intoxicados"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "plomo"
+        }
+      ],
+      "uuid": "be79a61c-244d-4598-abb0-e22cadea8fb4"
+    },
+    {
+      "start_time": 54,
+      "end_time": 57,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Dos murieron recientemente."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "muertes-obreras"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "dato-reciente"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "consecuencias-de-la-enfermedad"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "dos muertos recientes"
+        }
+      ],
+      "uuid": "7d569478-8caf-4d93-83a6-2314b8c59603"
+    },
+    {
+      "start_time": 57,
+      "end_time": 72,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "El Saturnismo es impotencia sexual, dolor de cabeza insoportable, dolor en los huesos, mareos, hormigueos en los pies, acidez estomacal, mucho sueÃ±o, debilidad general."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "sintomas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "descripcion-clinica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "salud-obrera"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Saturnismo"
+        }
+      ],
+      "uuid": "91f151c6-6f9c-45a8-ade5-1068ff4f258b"
+    },
+    {
+      "start_time": 71,
+      "end_time": 79,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "La ropa estÃ¡ contaminada y al lavarla en las casas se intoxican tambiÃ©n las mujeres y los hijos."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "contaminacion-domestica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ropa-de-trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "salud-familiar"
+        }
+      ],
+      "uuid": "5909592d-1c7b-40ed-a862-1eb8c0674ade"
+    },
+    {
+      "start_time": 85,
+      "end_time": 103,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "y ahora el 18 de enero se lo muere el compaÃ±ero paulito burgare y decÃ­a paro cardiaco y yo creo que todos los compaÃ±eros que se estÃ¡n muriendo ahora en la fecha que la patronal prÃ¡cticamente lo estÃ¡ matando todos los compaÃ±eros puede ser que todos los que suframos paro cardiaco estemos en inicio"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "testimonio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "muerte-de-companiero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "paro cardiaco"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "18 de enero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Paulito Burgat"
+        }
+      ],
+      "uuid": "14d262d9-e016-4788-ae22-b04336a26355"
+    },
+    {
+      "start_time": 102,
+      "end_time": 118,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yo creo que es un poco de la misma fÃ¡brica que estamos atando a los compaÃ±eros y es algo que el plomo estÃ¡ apetando a la gente, digamos, que esa enfermedad sea, digamos, de paro cardÃ­aco."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "hipotesis-causal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "plomo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "fabrica-como-causa"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "paro cardiaco"
+        }
+      ],
+      "uuid": "6cae3fdd-eb72-4d26-b8d3-33b93bcb52da"
+    },
+    {
+      "start_time": 117,
+      "end_time": 124,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Bueno, yo de lo que te puedo decir, se ve bien que de los 17 aÃ±os que llevo de trabajo allÃ¡,"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "antiguedad-laboral"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "experiencia-obrera"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "relato-en-primera-persona"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "17 anios de trabajo"
+        }
+      ],
+      "uuid": "b90c198a-5ea2-4b65-98b7-a73dfdcd0921"
+    },
+    {
+      "start_time": 124,
+      "end_time": 127,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Todos los compaÃ±eros que murieron, todos."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "mortalidad-obrera"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "companieros-fallecidos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "memoria-colectiva"
+        }
+      ],
+      "uuid": "c8c2263d-16d3-49b3-8b7f-fd7795455ee9"
+    },
+    {
+      "start_time": 128,
+      "end_time": 133,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "La defunciÃ³n decÃ­a para los cardiacos, asÃ­ que quiere decir que todos los cardiacos vinieron a trabajar a ILSUM."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "certificados-de-defuncion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "sospecha-patronal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "causa-de-muerte"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "INSUD"
+        }
+      ],
+      "uuid": "6450cfbc-01c6-4a91-8723-5c6f695ac0ed"
+    },
+    {
+      "start_time": 133,
+      "end_time": 135,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "No puede ser, debe ser."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "razonamiento"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "certeza"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "fragmento-breve"
+        }
+      ],
+      "uuid": "8ea698e7-344d-4f44-9e46-3fcda565a227"
+    },
+    {
+      "start_time": 134,
+      "end_time": 144,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Con respecto a la misma enfermedad de esto de desatornismo que estamos sufriendo nosotros, que antes no se destapÃ³ a la bolsa, pero ahora como se destapÃ³ a la bolsa, es ese."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ocultamiento-de-la-enfermedad"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "identificacion-de-la-causa"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Saturnismo"
+        }
+      ],
+      "uuid": "d5f611c2-6d68-4b46-b1d0-e24ab7c71c53"
+    },
+    {
+      "start_time": 148,
+      "end_time": 152,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Â¡Viva la viva, la olla popular!"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "canto"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "olla-popular"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "estribillo"
+        }
+      ],
+      "uuid": "4f601601-2bff-4e90-b4d5-905153960057"
+    },
+    {
+      "start_time": 151,
+      "end_time": 156,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Â¡Y nunca, y nunca tenemos que aflojar!"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "perseverancia"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "resistencia"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "consigna"
+        }
+      ],
+      "uuid": "9a1cae31-4110-453e-be88-400811549b88"
+    },
+    {
+      "start_time": 155,
+      "end_time": 160,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Â¡Y viva, y viva la olla popular!"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "solidaridad-barrial"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "alabanza-a-la-olla"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "estribillo"
+        }
+      ],
+      "uuid": "7e0d91bd-5304-401a-9421-89e0bfdc2bc1"
+    },
+    {
+      "start_time": 160,
+      "end_time": 164,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Â¡Y nunca, y nunca tenemos que aflojar!"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "no-ceder"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "lucha-sostenida"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "estribillo"
+        }
+      ],
+      "uuid": "56d8ed7a-946b-4167-8f0f-e0a9a79ed578"
+    },
+    {
+      "start_time": 163,
+      "end_time": 169,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Â¡Y carne, y hueso, ni aceite en la sartÃ©n!"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "carencia-alimentaria"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "pobreza"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "canto"
+        }
+      ],
+      "uuid": "6768583a-6c7b-499b-b4a4-7d9690e79d31"
+    },
+    {
+      "start_time": 168,
+      "end_time": 177,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Un poco de agua y polenta de almacÃ©n, ni un guita ni un mango, quisena sin cobrar."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "alimentacion-precaria"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajo-sin-paga"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "olla-popular"
+        }
+      ],
+      "uuid": "9adc47bd-c46a-44e1-a515-a3f22bb6fb56"
+    },
+    {
+      "start_time": 176,
+      "end_time": 188,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Por eso quesemos la olla popular, que el barrio y la gente nos trae de morfar, y viva, y viva la olla popular."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "solidaridad-barrial"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "alimento-comunitario"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "lunfardo"
+        }
+      ],
+      "uuid": "096145a6-9905-44a9-afc6-19ca26ab3b57"
+    },
+    {
+      "start_time": 188,
+      "end_time": 214,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "La ajeta de alguno no puedes asupar Los ganas milicos te vas a nachagar Y viva, y viva la olla popular Y viva mi muerto tenemos que aflojar Y viva, y viva la olla popular Y nunca, y nunca tenemos que aflojar"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "critica-a-los-militares"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "fragmento-ininteligible"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "estribillo"
+        }
+      ],
+      "uuid": "30468a0b-4e1c-417e-bd7b-ae990e4d4af9"
+    },
+    {
+      "start_time": 214,
+      "end_time": 227,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "No se quiere decir que la movilizaciÃ³n y todo lo que hasta la fecha hemos trabajado y la conciencia de todos los sobreros de Matanza estÃ¡n con nosotros."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "discurso-politico"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "conciencia-obrera"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "movilizacion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Matanza"
+        }
+      ],
+      "uuid": "8afa0989-71aa-4b00-b8e3-77c082c5a2e7"
+    },
+    {
+      "start_time": 226,
+      "end_time": 238,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Y ya, como les dije, en varias oportunidades, acÃ¡ nosotros vamos a salir adelante con todos los compaÃ±eros, con todo Matanza y vamos a ir adelante y caiga, quien caiga,"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "lucha-colectiva"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "determinacion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "unidad-obrera"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Matanza"
+        }
+      ],
+      "uuid": "78684f59-cd81-40bf-b4ac-25a2e1bb3560"
+    },
+    {
+      "start_time": 238,
+      "end_time": 245,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "vamos a ir adelante, porque este problema no es un problema de Inso nada mÃ¡s, sino es un problema del paÃ­s."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "problema-del-pais"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "alcance-nacional"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "conflicto-laboral"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "INSUD"
+        }
+      ],
+      "uuid": "7bf25cb4-64db-4772-91da-36d9d7543b95"
+    },
+    {
+      "start_time": 244,
+      "end_time": 250,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Y hacer el problema del paÃ­s es el problema de todos los trabajadores."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "clase-trabajadora"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "solidaridad-de-clase"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "responsabilidad-colectiva"
+        }
+      ],
+      "uuid": "7cb05fec-5daa-49b8-9e5b-c206719ae652"
+    },
+    {
+      "start_time": 249,
+      "end_time": 256,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Y con ese problema de trabajadores ustedes saben que eso no es Ãºnico que pueden salvar el paÃ­s."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "salvacion-del-pais"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "protagonismo-obrero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "discurso-politico"
+        }
+      ],
+      "uuid": "92282f22-821e-4992-9658-724b83fe158f"
+    },
+    {
+      "start_time": 256,
+      "end_time": 262,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Para perder ya no tenemos nada, pero para ganar tenemos bastante."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "nada-que-perder"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "determinacion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "consigna"
+        }
+      ],
+      "uuid": "39309011-7f52-4e26-b3ef-ff745459d518"
+    },
+    {
+      "start_time": 261,
+      "end_time": 267,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Ayer compaÃ±ero, adelante y vamos a ir en cualquier lado."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "conversacion-informal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "audio-poco-claro"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "desplazamiento"
+        }
+      ],
+      "uuid": "7c5b2f50-4669-41cc-aec2-d536717d829f"
+    },
+    {
+      "start_time": 266,
+      "end_time": 270,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Algunos no transformen, llegaron de algÃºn otro lado."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "llegada-de-companieros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "procedencia"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "fragmento-ininteligible"
+        }
+      ],
+      "uuid": "1ecf6319-35bb-46e2-b43f-e23c8699bce1"
+    },
+    {
+      "start_time": 274,
+      "end_time": 278,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Trabajamos a comer a el compaÃ±ero."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "audio-poco-claro"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "companerismo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "conversacion-informal"
+        }
+      ],
+      "uuid": "1ce6793d-4de4-4664-9774-15210b1140ff"
+    },
+    {
+      "start_time": 277,
+      "end_time": 279,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Â¿El compaÃ±ero?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "pregunta"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "dialogo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "fragmento-breve"
+        }
+      ],
+      "uuid": "8d880227-512b-4534-90b7-f001c1e665ce"
+    },
+    {
+      "start_time": 278,
+      "end_time": 280,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Â¿QuÃ© tal?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "saludo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "intercambio-verbal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "conversacion-informal"
+        }
+      ],
+      "uuid": "12d699e0-4386-42ce-a675-a0dbec69991c"
+    },
+    {
+      "start_time": 279,
+      "end_time": 281,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Â¿CÃ³mo va la cosa?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "pregunta-por-la-situacion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "dialogo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "fragmento-breve"
+        }
+      ],
+      "uuid": "08ca2630-fbf7-4a07-bccd-9f455168376b"
+    },
+    {
+      "start_time": 280,
+      "end_time": 284,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "La verdad que estÃ¡ medio cuido."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "respuesta"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "estado-de-la-situacion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "audio-poco-claro"
+        }
+      ],
+      "uuid": "52040451-fbc1-4871-859c-5e4e2b8ecad1"
+    },
+    {
+      "start_time": 283,
+      "end_time": 285,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Â¿QuÃ© es el que no me da verdad?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "pregunta"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "duda"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "fragmento-ininteligible"
+        }
+      ],
+      "uuid": "af54de1c-8b87-45e3-abd0-65a6dc91978c"
+    },
+    {
+      "start_time": 284,
+      "end_time": 286,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Es una muy buena villa."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "villa"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "valoracion-del-barrio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "dialogo"
+        }
+      ],
+      "uuid": "225d1942-77d2-4fbd-839b-fabce7de5799"
+    },
+    {
+      "start_time": 285,
+      "end_time": 292,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Como te voy a ver del amparo, el otro compaÃ±ero de la Villa de Antena responde."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "presentacion-de-companiero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "apoyo-barrial"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "audio-poco-claro"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Villa de Antena"
+        }
+      ],
+      "uuid": "ac6949b8-4d01-4320-91a3-a40a3c8282c4"
+    },
+    {
+      "start_time": 292,
+      "end_time": 296,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "O sea, la Villa de Antena es una villa muy grande acÃ¡ de Matanza."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "villa"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "descripcion-del-lugar"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "geografia-local"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Villa de Antena"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Matanza"
+        }
+      ],
+      "uuid": "e321fb27-8495-4c8a-98a4-f652de7e6046"
+    },
+    {
+      "start_time": 295,
+      "end_time": 297,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "EstÃ¡ cerquita acÃ¡."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cercania"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "fragmento-breve"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "dialogo"
+        }
+      ],
+      "uuid": "8b328638-6187-482f-8c2c-bdbfa68ce2ae"
+    },
+    {
+      "start_time": 297,
+      "end_time": 304,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Y ahÃ­ hay una comisiÃ³n Ãºnica que ayer en su reuniÃ³n se ha asociado con compaÃ±ero de insub."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "comision-unica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "alianza"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "solidaridad-territorial"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "INSUD"
+        }
+      ],
+      "uuid": "b2a9d415-e964-4f4e-beaa-93f8acfa28b6"
+    },
+    {
+      "start_time": 304,
+      "end_time": 313,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Ofrecen todo lo que pueden, ofrecen las casas de los compaÃ±eros para ustedes, para tener las cosas de ustedes, lo que necesitas."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ofrecimiento-de-casas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "solidaridad-barrial"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "apoyo-material"
+        }
+      ],
+      "uuid": "ee362235-96b1-498f-a5f0-216a4629a4b1"
+    },
+    {
+      "start_time": 312,
+      "end_time": 315,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Esa es el problema, Matias, no querÃ­amos hablar nada."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "miedo-a-hablar"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "dialogo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "interpelacion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Matias"
+        }
+      ],
+      "uuid": "e34bb2a8-314e-443b-8fa7-5b392b0d841b"
+    },
+    {
+      "start_time": 315,
+      "end_time": 319,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Bueno, y no estÃ¡ amenazado de muerte."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "amenazas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "persecucion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "situacion-de-riesgo"
+        }
+      ],
+      "uuid": "6791c0ba-8c71-43fa-82c3-aa3e27fef810"
+    },
+    {
+      "start_time": 318,
+      "end_time": 322,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Hace el dÃ­a que no voy al caso."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "relato-personal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "fragmento-ininteligible"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "dialogo"
+        }
+      ],
+      "uuid": "3c9eeac9-2716-4886-8805-7cc865b2dce6"
+    },
+    {
+      "start_time": 321,
+      "end_time": 325,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "En los primeros dÃ­as tuve que llevarla a familia de otro lado."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "desplazamiento-familiar"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "proteccion-familiar"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "amenazas"
+        }
+      ],
+      "uuid": "19805b5c-ad92-4257-8d22-f3248cd586ab"
+    },
+    {
+      "start_time": 325,
+      "end_time": 331,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "TambiÃ©n el compaÃ±ero este Moreira, viste lo amenazado, lo tirÃ³ en la casa cuando serÃ­a toro."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "violencia"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "agresion-a-companiero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "hostigamiento"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Moreira"
+        }
+      ],
+      "uuid": "dda142bc-adf7-4281-8e8e-83e0e7c0f32b"
+    },
+    {
+      "start_time": 332,
+      "end_time": 342,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "La patronada por un lado no tiene el plomo todo el cuerpo y la burocracia no tiene el plomo tambiÃ©n por otro lado."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "patronal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "burocracia"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "plomo"
+        }
+      ],
+      "uuid": "4941d412-af46-4079-b5b7-cb50606ef586"
+    },
+    {
+      "start_time": 341,
+      "end_time": 346,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "AsÃ­ que no tenemos alternativas de ningÃºn lado, por todo lado estamos."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "sin-alternativas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "desamparo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cerco-institucional"
+        }
+      ],
+      "uuid": "3f1bda34-5a2b-4dca-a2fc-5a68c64b7fb5"
+    },
+    {
+      "start_time": 346,
+      "end_time": 363,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Ah, sÃ­, pero nosotros seguimos teniendo confianza en el pueblo trabajador y el pueblo argentino que estÃ¡ unido y con esto no hay mejor fuerza mÃ¡s grande que el pueblo trabajador, el logrero que nos sale adelante."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "confianza-en-el-pueblo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "unidad-obrera"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "fuerza-popular"
+        }
+      ],
+      "uuid": "b235cb86-5da0-406b-b746-235d81cac498"
+    },
+    {
+      "start_time": 362,
+      "end_time": 369,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "AsÃ­ que las banderas de nuestros compaÃ±eros que cayeron, como se hace de Paulito Burgat, la vamos a levantar y vamos a salir adelante."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "homenaje-a-caidos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "banderas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "continuidad-de-la-lucha"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Paulito Burgat"
+        }
+      ],
+      "uuid": "fcb0f0cf-4b7a-4afd-9c71-7dd1f364af4d"
+    },
+    {
+      "start_time": 383,
+      "end_time": 407,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Ese es tener mala pata De cualquier forma me matan Las ollas que hierven, despuÃ©s se destapan El gas de la muerte se mete en las ropas Y el pobre operario lo lleva a su casa Ya ver extractores, la cosa no pasa"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "canto"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "gas-de-la-muerte"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ollas-y-ropas"
+        }
+      ],
+      "uuid": "7d20c9a2-66e8-4efb-8258-5c8608c1e912"
+    },
+    {
+      "start_time": 407,
+      "end_time": 423,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Las mÃ¡scaras brillan tambiÃ©n por su ausencia y el cruelza, tÃº mismo destruye la mente, lo cubre por dentro, los asimpotentes y nadie se entera ni la presidente."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "falta-de-proteccion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "crueldad-patronal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "silencio-oficial"
+        }
+      ],
+      "uuid": "fce19b0c-dc57-4a4a-b7bf-c4d0417cf8e1"
+    },
+    {
+      "start_time": 422,
+      "end_time": 434,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Te matan si no trabajo, y si trabajo me matan de hambre de plomo de bala,"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "dilema-trabajo-muerte"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "hambre"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "violencia"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "plomo"
+        }
+      ],
+      "uuid": "14e7365a-7612-4862-99c6-0a8c057d0a2e"
+    },
+    {
+      "start_time": 435,
+      "end_time": 440,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "de alguna forma te matan."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "muerte-inevitable"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "fragmento-incompleto"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "canto"
+        }
+      ],
+      "uuid": "f75e808b-9b51-41c1-a005-5804fb2b5558"
+    },
+    {
+      "start_time": 439,
+      "end_time": 456,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "En vez de ocultarles que estÃ¡n bien podridos, porque no les toman radiografÃ­as, habrÃ¡ que pelearle a la policÃ­a, al mÃ©dico, al trompa y a la infanterÃ­a."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "radiografias"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "denuncia-de-complicidades"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "llamado-a-la-lucha"
+        }
+      ],
+      "uuid": "775adfd1-f338-4a1c-9838-1b0a7f24b33c"
+    },
+    {
+      "start_time": 456,
+      "end_time": 464,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Me matan si no trabajo, y si trabajo me matan."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "dilema-trabajo-muerte"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "estribillo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "canto"
+        }
+      ],
+      "uuid": "9ff34498-6fc9-4d2c-8cd9-51bb06e5125d"
+    },
+    {
+      "start_time": 470,
+      "end_time": 474,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Bueno, yo entrÃ© en el cincuenta y cuatro."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "antiguedad-laboral"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "testimonio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ingreso-a-la-fabrica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cincuenta y cuatro"
+        }
+      ],
+      "uuid": "492dcaf5-96f3-4330-af5f-cdd701760a63"
+    },
+    {
+      "start_time": 474,
+      "end_time": 476,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Ya va a ser veinte aÃ±os."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "duracion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trayectoria-laboral"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "fragmento-breve"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "veinte anios"
+        }
+      ],
+      "uuid": "2da50d0a-5d60-4c1a-bac7-452aaf1d4f40"
+    },
+    {
+      "start_time": 475,
+      "end_time": 483,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "A mÃ­ me hicieron anÃ¡lisis como a todo el personal del asunto del plomo, de orine, de todo."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "analisis-medicos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "control-medico"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "plomo"
+        }
+      ],
+      "uuid": "76118415-fc3b-432c-b03a-7d672bb67505"
+    },
+    {
+      "start_time": 483,
+      "end_time": 487,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Pero todo el personal siempre salÃ­a perfectamente bien."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "resultados-normales"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "negacion-medica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "encubrimiento"
+        }
+      ],
+      "uuid": "50d32aba-9224-4481-a1b8-9cf95e79fe65"
+    },
+    {
+      "start_time": 487,
+      "end_time": 490,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Con los mÃ©dicos de la compaÃ±Ã­a Sano y Bueno."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "medicos-de-la-compania"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "complicidad-medica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "empresa-y-salud"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Sano y Bueno"
+        }
+      ],
+      "uuid": "ba74a7af-0233-4e59-9732-b0db939c3944"
+    },
+    {
+      "start_time": 490,
+      "end_time": 498,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Ahora nosotros cuimos a la elabona, se lo analicen, resumida cuenta que nosotros estamos entocicados con plomo."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "segundo-analisis"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "intoxicacion-por-plomo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "contraste-de-diagnosticos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "plomo"
+        }
+      ],
+      "uuid": "7021f374-82c0-48d9-83e9-d8848410f40c"
+    },
+    {
+      "start_time": 498,
+      "end_time": 503,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Todos los mÃ©dicos a nosotros dijeron, ustedes dicen, no es tan enfermo, dice."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "negacion-medica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "minimizacion-del-dano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "diagnostico"
+        }
+      ],
+      "uuid": "29ca4bac-dbaa-4d1c-bfcf-27c437943f40"
+    },
+    {
+      "start_time": 502,
+      "end_time": 505,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Ustedes, lo que pasa, estÃ¡n podridos."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "diagnostico-grave"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "estado-de-salud"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "contradiccion"
+        }
+      ],
+      "uuid": "8d99aaa3-e0a8-4ea2-80eb-67e936db04ad"
+    },
+    {
+      "start_time": 505,
+      "end_time": 509,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Y asÃ­ le pasÃ³ a otro compaÃ±ero mÃ¡s antes, el compaÃ±ero Conrado."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "caso-de-companiero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "negligencia-medica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "testimonio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Conrado"
+        }
+      ],
+      "uuid": "00e2e086-5182-4032-a270-0fcd5f03ea23"
+    },
+    {
+      "start_time": 509,
+      "end_time": 518,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "TambiÃ©n le dijo que tenÃ­a angina roja y le puso las incesiones y ahÃ­ en la camilla como quedÃ³, asÃ­ quedÃ³."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "angina roja"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "intervencion-medica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "muerte-en-camilla"
+        }
+      ],
+      "uuid": "4fbc49c3-cc60-4451-80fd-367b3e829c47"
+    },
+    {
+      "start_time": 517,
+      "end_time": 520,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "No se levantÃ³ mal, compaÃ±ero."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "dialogo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "desenlace"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "fragmento-breve"
+        }
+      ],
+      "uuid": "b30cc51b-57f2-4ed9-b2d3-b3091e3b1360"
+    },
+    {
+      "start_time": 519,
+      "end_time": 520,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Â¿Por yo?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "pregunta"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "duda"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "audio-poco-claro"
+        }
+      ],
+      "uuid": "fc2f120b-64ae-4112-b9dd-b5f8d7898d99"
+    },
+    {
+      "start_time": 520,
+      "end_time": 521,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "SÃ­, muriÃ³."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "confirmacion-de-muerte"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "dialogo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "fragmento-breve"
+        }
+      ],
+      "uuid": "b08d90a2-0017-4279-a4b5-fdafb09052e6"
+    },
+    {
+      "start_time": 521,
+      "end_time": 524,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "El final con raro."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "final-extranio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "audio-poco-claro"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "muerte-de-companiero"
+        }
+      ],
+      "uuid": "eeb68339-dc9a-434b-ab01-ee19b522eb8f"
+    },
+    {
+      "start_time": 523,
+      "end_time": 531,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "No habrÃ¡ alcanzado a colocar la mitad de la inyecciÃ³n cuando Ã©l dice que dos, tres, patado asÃ­ y ahÃ­ quedÃ³."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "inyeccion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "muerte-subita"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "negligencia-medica"
+        }
+      ],
+      "uuid": "b94cf739-80d9-413b-9319-e47ee36f48ed"
+    },
+    {
+      "start_time": 530,
+      "end_time": 534,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Usted acÃ¡ me puede recorrer dos, tres cuadras."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "recorrido-del-barrio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "entorno-toxico"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "dialogo"
+        }
+      ],
+      "uuid": "93e7f0c4-c5db-4022-a8eb-f9b8ebd07644"
+    },
+    {
+      "start_time": 534,
+      "end_time": 537,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "No va a encontrar un perro acÃ¡."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ausencia-de-animales"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "perros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "prueba-del-dano"
+        }
+      ],
+      "uuid": "7e52672f-7f1f-4472-b8ba-33034eb12372"
+    },
+    {
+      "start_time": 536,
+      "end_time": 539,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "No va a encontrar un gato tampoco."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "gatos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ausencia-de-vida"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "fragmento-breve"
+        }
+      ],
+      "uuid": "5bd9eda3-d518-4bd1-896b-805b353b0bfa"
+    },
+    {
+      "start_time": 539,
+      "end_time": 542,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Â¿Por quÃ© no lo va a encontrar a esos animales?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "pregunta-retorica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "animales"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "dialogo"
+        }
+      ],
+      "uuid": "5bf0bbff-c5fb-4ffd-9884-02c817615a8d"
+    },
+    {
+      "start_time": 541,
+      "end_time": 544,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Porque la fÃ¡brica lo estÃ¡ matando."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "fabrica-mortifera"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "causa-de-muerte"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "denuncia"
+        }
+      ],
+      "uuid": "0f0a8439-f9ce-47c7-92af-28027af97b07"
+    },
+    {
+      "start_time": 544,
+      "end_time": 548,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Que acÃ¡ un gato, 48 horas, no dura la animales."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "mortalidad-animal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "datos-temporales"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "prueba-del-dano"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "48 horas"
+        }
+      ],
+      "uuid": "45310853-b76f-42c6-8dbf-8ac7dd04fba8"
+    },
+    {
+      "start_time": 548,
+      "end_time": 549,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Se muere."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "muerte"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "fragmento-breve"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "entorno-toxico"
+        }
+      ],
+      "uuid": "53e87d3c-4263-45e9-accd-68cfa0924a57"
+    },
+    {
+      "start_time": 550,
+      "end_time": 553,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Este hizo es un cementerio."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "fabrica-cementerio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "metafora"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "denuncia"
+        }
+      ],
+      "uuid": "f8656c89-4b89-4e61-b685-0a3e16d0193c"
+    },
+    {
+      "start_time": 552,
+      "end_time": 556,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Otra cosa no se puede decir que es un cementerio."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cementerio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "insistencia"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "lugar-de-muerte"
+        }
+      ],
+      "uuid": "3a6929c6-c6ab-4347-b7cd-d1f55ee4b3ed"
+    },
+    {
+      "start_time": 555,
+      "end_time": 559,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Bueno, me da, yo le digo al mÃ©dico, mire, doctor, yo me siento mal."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "consulta-medica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "malestar"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "relato-en-primera-persona"
+        }
+      ],
+      "uuid": "984b1b59-1b65-46d3-b678-2270c6a35047"
+    },
+    {
+      "start_time": 558,
+      "end_time": 566,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Entonces me dice, bueno, tome ese dos de ahÃ­, tome esta pastillita, que se la da todo por dolor de cabeza, dolor de pies, se la da todo igual."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "pastilla-universal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "medicacion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "negacion-medica"
+        }
+      ],
+      "uuid": "34fcf1e8-9c23-425e-b787-83178d5a0a64"
+    },
+    {
+      "start_time": 566,
+      "end_time": 569,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Bueno, a los dos dÃ­as vengas a trabajar."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "vuelta-al-trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "presion-laboral"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "orden-medica"
+        }
+      ],
+      "uuid": "5ff3f7ec-cdb3-49f7-8d10-c2e347bfc48f"
+    },
+    {
+      "start_time": 568,
+      "end_time": 574,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Bueno, vengo a trabajar y le digo, mire, doctor, yo no voy a entrar a trabajar porque yo me siento mal."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "rechazo-a-trabajar"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "malestar"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "conflicto-con-el-medico"
+        }
+      ],
+      "uuid": "d1cc671a-02a8-42af-9ac7-9e782c2763d5"
+    },
+    {
+      "start_time": 573,
+      "end_time": 576,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Me dice, mire, usted no tiene nada."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "negacion-medica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "diagnostico-minimizado"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "dialogo"
+        }
+      ],
+      "uuid": "ff4a7606-db18-4825-abfc-dea3c3132999"
+    },
+    {
+      "start_time": 575,
+      "end_time": 578,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Digo, no, doctor, yo estoy enfermo."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "insistencia"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "reclamo-de-salud"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "autoafirmacion"
+        }
+      ],
+      "uuid": "f3ab0a5b-4715-4d56-bc68-b4f4d90d29f5"
+    },
+    {
+      "start_time": 577,
+      "end_time": 582,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Entonces me dice, bueno, arrelesÃ© con el jefe personal, JosÃ© MarÃ­a Cruzado."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "jefe-de-personal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "derivacion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "autoridad-patronal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Jose Maria Cruzado"
+        }
+      ],
+      "uuid": "ba3c7719-3b0b-442c-a6b9-92938f7d905f"
+    },
+    {
+      "start_time": 582,
+      "end_time": 585,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Y yo, el mÃ©dico me dijo asÃ­."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "relato-en-primera-persona"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "dialogo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "aclaracion"
+        }
+      ],
+      "uuid": "667910f1-31bf-4774-a261-86ee0270fce8"
+    },
+    {
+      "start_time": 584,
+      "end_time": 591,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yo le dije, mire, yo me voy a hablar con quien sea, pues yo no tengo pelo en la lengua, si yo me siento mal, voy a ir a discutir con quien sea."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "reclamo-de-salud"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "determinacion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "enfrentamiento-con-la-patronal"
+        }
+      ],
+      "uuid": "eb0ee0b4-2adc-4ddc-ac49-2b000f0c6cda"
+    },
+    {
+      "start_time": 591,
+      "end_time": 593,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Voy a hablar con el jefe del personal, Â¿viste?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "jefe-de-personal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "decision"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "dialogo"
+        }
+      ],
+      "uuid": "74306ca5-6909-4069-a994-a870c738a8e2"
+    },
+    {
+      "start_time": 593,
+      "end_time": 596,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Y me dice el jefe del personal, Â¿quÃ© le pasa a usted?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "pregunta"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "autoridad-patronal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "escucha-formal"
+        }
+      ],
+      "uuid": "73af68b5-5e93-48c8-80b4-6b7b0d674eed"
+    },
+    {
+      "start_time": 595,
+      "end_time": 600,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yo me digo, el mÃ©dico, no sÃ©, si me no me quiere atender o no sÃ© lo que le pasa a Ã©l, le digo."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "queja"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "medico-de-fabrica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "desatencion-medica"
+        }
+      ],
+      "uuid": "d21ee470-3c5b-4e26-8a6e-9da73b22553b"
+    },
+    {
+      "start_time": 599,
+      "end_time": 602,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yo me siento mal y Ã©l me dice que no tengo nada."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "malestar"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "negacion-medica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "contradiccion"
+        }
+      ],
+      "uuid": "2061a4b6-4799-4e99-9663-8da90d0be84b"
+    },
+    {
+      "start_time": 601,
+      "end_time": 604,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Me dice el mÃ©dico de la fÃ¡brica, usted estÃ¡ mejor que yo."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "medico-de-fabrica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "desprecio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "actitud-prepotente"
+        }
+      ],
+      "uuid": "d8e99d98-0bfc-4105-a8a1-9467fa0f6e6f"
+    },
+    {
+      "start_time": 604,
+      "end_time": 607,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yo a usted le dije que usted estaba sano y no tenÃ­a nada, me dijo."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "diagnostico-previo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "insistencia-del-medico"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "dialogo"
+        }
+      ],
+      "uuid": "fda6dc2c-8a14-4ceb-8f3e-27b178e90e90"
+    },
+    {
+      "start_time": 606,
+      "end_time": 610,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Me dijo asÃ­ como repotente, Â¿viste?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "prepotencia"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trato-medico"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "interpelacion"
+        }
+      ],
+      "uuid": "7c13ae23-cfa0-44da-bbf7-9fb2cc978a7f"
+    },
+    {
+      "start_time": 609,
+      "end_time": 611,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Bueno, le digo, estÃ¡ bien."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "aceptacion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "dialogo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "fragmento-breve"
+        }
+      ],
+      "uuid": "fd9a5d06-267b-4feb-8f16-383be7c9c9bf"
+    },
+    {
+      "start_time": 610,
+      "end_time": 613,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Dice, el lunes venga a trabajar."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "orden-de-trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "vuelta-al-trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "autoridad-patronal"
+        }
+      ],
+      "uuid": "f2c826a7-42e1-4b62-8827-654615504ca0"
+    },
+    {
+      "start_time": 612,
+      "end_time": 615,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Esto fue un dÃ­a, vÃ­bamos, Â¿viste?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cronologia"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "fragmento-ininteligible"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "relato-en-primera-persona"
+        }
+      ],
+      "uuid": "a2cd4e91-e835-42eb-a15b-523edc4781ed"
+    },
+    {
+      "start_time": 614,
+      "end_time": 616,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "El lunes venga a trabajar."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "repeticion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "exigencia-laboral"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "fragmento-breve"
+        }
+      ],
+      "uuid": "bb74e1a8-0e58-4e6f-a7ab-7dbc23d47889"
+    },
+    {
+      "start_time": 615,
+      "end_time": 619,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Ahora yo el lunes tenÃ­a que ir al mÃ©dico de la bomba, Â¿viste?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "medico-externo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "consulta-independiente"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "relato-en-primera-persona"
+        }
+      ],
+      "uuid": "c33e4e84-18b9-43f3-8142-e82ab9e80470"
+    },
+    {
+      "start_time": 618,
+      "end_time": 620,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "No, yo no era metalÃºrgica."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "aclaracion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "oficio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "audio-poco-claro"
+        }
+      ],
+      "uuid": "df3873a9-607c-47a9-87e4-53b8b806fc6a"
+    },
+    {
+      "start_time": 620,
+      "end_time": 626,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Bueno, voy allÃ¡ y les llevo los anÃ¡lisis al mÃ©dico al perÃ­n, al doctor al perÃ­n que nos salvÃ³ la vida a nosotros, como se dijo."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "medico-externo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "analisis-medicos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "salvacion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "doctor Perin"
+        }
+      ],
+      "uuid": "d735a62b-2740-4eed-a023-047165abfba9"
+    },
+    {
+      "start_time": 626,
+      "end_time": 629,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Y este... Me dice, pibes, vos estÃ¡s repodrido."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "diagnostico-grave"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "dialogo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "lunfardo"
+        }
+      ],
+      "uuid": "cee2a3f6-5f42-4bcc-baad-da98e985c416"
+    },
+    {
+      "start_time": 629,
+      "end_time": 633,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Entonces ahÃ­ me mandÃ³ a hacer los anÃ¡lisis con la doctora AnasÃ­n GermÃ¡n."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "derivacion-medica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "analisis-medicos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "medico-externo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "doctora Anasin German"
+        }
+      ],
+      "uuid": "6ceb836c-483f-4983-9675-fbac29a177f3"
+    },
+    {
+      "start_time": 632,
+      "end_time": 635,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Y asÃ­, efectivamente, fue que estaba repodrido."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "confirmacion-de-diagnostico"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "contraste-de-diagnosticos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "enfermedad-confirmada"
+        }
+      ],
+      "uuid": "ba042373-0fa4-4624-a0c7-8a4497e97901"
+    },
+    {
+      "start_time": 634,
+      "end_time": 637,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Y ya, mirad, ya te digo, siete meses."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "pronostico"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "expectativa-de-vida"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "datos-medicos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "siete meses"
+        }
+      ],
+      "uuid": "ea9c597e-ed18-4af4-919d-f1b5313bb329"
+    },
+    {
+      "start_time": 636,
+      "end_time": 639,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "AsÃ­ que vos podÃ©s fijarte quÃ© clase de mÃ©dico."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "critica-a-medicos"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "complicidad-medica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cierre-del-relato"
+        }
+      ],
+      "uuid": "f4a14a85-3c43-4bd3-b58c-1d2d2b24d232"
+    },
+    {
+      "start_time": 638,
+      "end_time": 644,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Creo que el ejemplo, el siglo tenemos que dar los obridos, como hay muchas oportunidades."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "ejemplo-obrero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "llamado-a-la-accion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "lucha-colectiva"
+        }
+      ],
+      "uuid": "23205c4d-5ff5-4511-8af4-694ba30afe63"
+    },
+    {
+      "start_time": 643,
+      "end_time": 645,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "29 de marzo de 1974."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "fecha"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "marcador-temporal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cronologia"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "29 de marzo de 1974"
+        }
+      ],
+      "uuid": "9b7623c8-8075-4f00-a428-af668f751636"
+    },
+    {
+      "start_time": 648,
+      "end_time": 656,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Cansados de tantas promesas oficiales, los obreros de insult y la matanza deciden movilizarse hacia el Congreso."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "movilizacion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Congreso"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "promesas-incumplidas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "INSUD"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Matanza"
+        }
+      ],
+      "uuid": "8e6e1eee-e0ae-4ad5-9164-45f37e782f48"
+    },
+    {
+      "start_time": 672,
+      "end_time": 687,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "prÃ¡cticamente del paÃ­s porque los compaÃ±eros que estÃ¡n enfermos con plomo de la sangre y el ditame que nosotros vamos al Congreso para que salga una ley que favoreca la clase obrera en general."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "reclamo-legislativo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "clase-trabajadora"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "intoxicacion-por-plomo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Congreso"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "plomo"
+        }
+      ],
+      "uuid": "99a028fc-8cd1-49a0-a9e9-5bbfb6963bf0"
+    },
+    {
+      "start_time": 686,
+      "end_time": 692,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Eso es compaÃ±ero, eso es lo que nosotros vamos a pedir allÃ¡."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "proposito-de-la-movilizacion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "dialogo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ratificacion"
+        }
+      ],
+      "uuid": "6cdf252e-436d-4f1f-8298-5741a0d15a62"
+    },
+    {
+      "start_time": 692,
+      "end_time": 693,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Â¡SuscrÃ­bete!"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "error-de-transcripcion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "sin-contenido"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "audio-no-verbal"
+        }
+      ],
+      "uuid": "418feaf6-5da4-4ab5-b89f-8ec8a2ffb986"
+    },
+    {
+      "start_time": 692,
+      "end_time": 694,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Â¡SuscrÃ­bete!"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "error-de-transcripcion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "sin-contenido"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "audio-no-verbal"
+        }
+      ],
+      "uuid": "e62f7a7b-844c-433e-b419-27288032624a"
+    },
+    {
+      "start_time": 693,
+      "end_time": 694,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Â¡SuscrÃ­bete!"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "error-de-transcripcion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "sin-contenido"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "audio-no-verbal"
+        }
+      ],
+      "uuid": "9a9225fe-7fb8-4d92-8889-620bf95742bd"
+    },
+    {
+      "start_time": 724,
+      "end_time": 726,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Ay ay ay..."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "vocalizacion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "expresion-colectiva"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "audio-no-verbal"
+        }
+      ],
+      "uuid": "393f65d5-4276-4ff7-b133-249f5f31d03f"
+    },
+    {
+      "start_time": 731,
+      "end_time": 744,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Y que sea ahora mismo, y que sea ahora mismo, que nos trabe las quiseas, y que se acabe, y que se acabe, y que se acabe."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "consigna"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "reclamo-de-urgencia"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "canto"
+        }
+      ],
+      "uuid": "394b5ed7-f782-409f-ab0f-53d6815a3ed7"
+    },
+    {
+      "start_time": 758,
+      "end_time": 760,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Â¡Que va cabez!"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "audio-poco-claro"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "consigna"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "error-de-transcripcion"
+        }
+      ],
+      "uuid": "70c728ae-6318-4d02-85b7-88dccb0a78ca"
+    },
+    {
+      "start_time": 773,
+      "end_time": 790,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Se han expuesto largamente el problema, le han entregado el petitorio y los diputados se han comprometido a asumir el problema y hacer todo lo posible dentro de este marco limitado, como saben ustedes, que es el Parlamento."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "petitorio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "diputados"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "compromiso-parlamentario"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Parlamento"
+        }
+      ],
+      "uuid": "0547a837-5bbf-42a9-b8a1-5cdaf190ed17"
+    },
+    {
+      "start_time": 789,
+      "end_time": 805,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "pero han sido atendidos, han comprendido la justicia de la lucha, la insalubridad absoluta que hay en el Sud, que es una de las empresas mÃ¡s fuertes, moropÃ³licas del Grupo Hoshil y que explota a sus obreros en la forma mÃ¡s lamentable que puede ocurrir en la Argentina."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "insalubridad"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "empresa-monopolica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "explotacion-obrera"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "INSUD"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Grupo Hoshil"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Argentina"
+        }
+      ],
+      "uuid": "f37e1313-54f8-4b3e-ade9-0c58b19b825b"
+    },
+    {
+      "start_time": 805,
+      "end_time": 810,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Este peditorio ha sido recogido y va a ser movido del Congreso el problema."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "tratamiento-parlamentario"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Congreso"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "resultado-de-la-gestion"
+        }
+      ],
+      "uuid": "cdabf37b-8f59-495f-87c6-286c5e7a5121"
+    },
+    {
+      "start_time": 810,
+      "end_time": 817,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Pero una vez mÃ¡s queremos recordar, la lucha no se libra del Congreso, sino que la libra a los propios trabajadores."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "lucha-de-base"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "limites-del-parlamento"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "protagonismo-obrero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Congreso"
+        }
+      ],
+      "uuid": "01bf9d1d-b690-4294-855a-729e17229e7a"
+    },
+    {
+      "start_time": 816,
+      "end_time": 819,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "SÃ³lo el pueblo salvarÃ¡ al pueblo."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "lema"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "solidaridad-popular"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "fuerza-popular"
+        }
+      ],
+      "uuid": "bf268f86-9253-43fa-b742-5ed585ef128e"
+    },
+    {
+      "start_time": 818,
+      "end_time": 820,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "No debemos olvidar esto."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "advertencia"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "enfasis"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "fragmento-breve"
+        }
+      ],
+      "uuid": "5706a316-792d-463a-947f-2e810d803a85"
+    },
+    {
+      "start_time": 819,
+      "end_time": 821,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Â¡MobilizaciÃ³n!"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "consigna"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "movilizacion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "estribillo"
+        }
+      ],
+      "uuid": "bfc95806-c57b-405a-aa83-06623d9710aa"
+    },
+    {
+      "start_time": 820,
+      "end_time": 824,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Â¡Hasta la soluciÃ³n!"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "perseverancia"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "continuidad-de-la-lucha"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "estribillo"
+        }
+      ],
+      "uuid": "e5e6720d-1f50-49de-ad3b-19f5867aaae2"
+    },
+    {
+      "start_time": 823,
+      "end_time": 825,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Â¡MobilizaciÃ³n!"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "movilizacion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "llamado-a-la-accion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "consigna"
+        }
+      ],
+      "uuid": "15f9ad81-1dbf-4d60-8c83-5659b63d7972"
+    },
+    {
+      "start_time": 824,
+      "end_time": 827,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Â¡Hasta la soluciÃ³n!"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "continuidad-de-la-lucha"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "perseverancia"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "consigna"
+        }
+      ],
+      "uuid": "b2b2f593-09bb-4a48-b1de-cdbf2657d6c8"
+    },
+    {
+      "start_time": 832,
+      "end_time": 846,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Ortega PeÃ±a, diputado del pueblo, abogado de presos polÃ­ticos, apoyÃ³ siempre los ofrezos en conflicto, buscÃ³ continuamente la unidad entre la izquierda combativa y los sectores revolucionarios del peronismo."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "homenaje"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trayectoria-politica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "unidad-de-la-izquierda"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Ortega Penia"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "peronismo"
+        }
+      ],
+      "uuid": "6fd9ea42-385f-4a7e-9f82-d501a1125d1c"
+    },
+    {
+      "start_time": 846,
+      "end_time": 860,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Fue asesinado el 1 de agosto de 1974 por la sinista organizaciÃ³n para el militar, las 3A, pagadas y armadas por este gobierno pro-patronal y pro-imperialista."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "asesinato-politico"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "violencia-paraestatal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "critica-al-gobierno"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "1 de agosto de 1974"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "las 3A"
+        }
+      ],
+      "uuid": "08645a10-a4de-4cb2-8f57-95a49cdf887d"
+    },
+    {
+      "start_time": 861,
+      "end_time": 864,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Esta pelÃ­cula es nuestro homenaje."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "homenaje"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "autorreferencia-del-film"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "dedicatoria"
+        }
+      ],
+      "uuid": "88e3b088-455d-488a-8495-59e7e2564faa"
+    },
+    {
+      "start_time": 864,
+      "end_time": 871,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "CompaÃ±ero Ortega PeÃ±a, presente hasta la victoria siempre."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "presente"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "memoria"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "consigna"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Ortega Penia"
+        }
+      ],
+      "uuid": "1abfd55b-08df-4c55-8cc6-e61071eb5a4d"
+    },
+    {
+      "start_time": 872,
+      "end_time": 901,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "porque nosotros vamos a ir y el trabajador no le ataja paredes ni ametrilladora ni tanque porque nosotros estamos para defender como argentino y como argentino vamos a hacer todo lo que tenga nuestro alcance compaÃ±ero y por lo tanto vemos que vamos a seguir adelante la barrera no hay barrera para el trabajador no hay barrera para pedir lo que a nosotros hace falta nosotros estamos enfermos"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "determinacion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "no-hay-barreras"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "reclamo-obrero"
+        }
+      ],
+      "uuid": "3697a8ec-a5c2-4547-af69-b28dfd085dec"
+    },
+    {
+      "start_time": 901,
+      "end_time": 903,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "No podemos trabajar."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "incapacidad-laboral"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "enfermedad-obrera"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "fragmento-breve"
+        }
+      ],
+      "uuid": "f1aeeaae-f70e-4e22-9754-e3151386280f"
+    },
+    {
+      "start_time": 902,
+      "end_time": 906,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "PrÃ¡cticamente somos hombres inÃºtiles."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "autopercepcion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "inutilidad"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "consecuencias-de-la-enfermedad"
+        }
+      ],
+      "uuid": "dbe647f1-73ca-4c81-8668-61dd6240266e"
+    },
+    {
+      "start_time": 905,
+      "end_time": 908,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Â¿Hombres inÃºtiles por quÃ©?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "pregunta-retorica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "dialogo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "interpelacion"
+        }
+      ],
+      "uuid": "a0e692a3-63a7-4bd1-9268-96c1e0b3e6fa"
+    },
+    {
+      "start_time": 907,
+      "end_time": 917,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Porque las empresas, los monopolios, los Ãºnicos que les interesa hacerse, mÃ¡s ricos, mÃ¡s ricos cada vez, a causa de nuestra vida."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "monopolios"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "enriquecimiento-patronal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "explotacion-obrera"
+        }
+      ],
+      "uuid": "1180483b-aed3-4172-8dbd-987647344adb"
+    },
+    {
+      "start_time": 916,
+      "end_time": 920,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Y nuestra vida vamos a dar sÃ­, vamos a dar nuestra vida."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "entrega-de-la-vida"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "sacrificio"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "determinacion"
+        }
+      ],
+      "uuid": "82ec7e18-950e-4ed3-8ccc-4b665a585a07"
+    },
+    {
+      "start_time": 919,
+      "end_time": 923,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Pero reclamamos lo que tenemos que reclamar."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "reclamo-obrero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "justicia"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "derechos-laborales"
+        }
+      ],
+      "uuid": "661cd663-9ea4-4747-bd55-5726ff28041f"
+    },
+    {
+      "start_time": 922,
+      "end_time": 926,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Haciendo justicia, pedir que se haga justicia."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "peticion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "exigencia-de-justicia"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "enfasis"
+        }
+      ],
+      "uuid": "3c958d18-fedb-48af-aac9-e6247a904576"
+    },
+    {
+      "start_time": 925,
+      "end_time": 928,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Y la justicia como lo vamos a hacer, movilizando."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "movilizacion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "metodo-de-lucha"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "justicia"
+        }
+      ],
+      "uuid": "e32931df-3002-41de-a380-10aec83957cd"
+    },
+    {
+      "start_time": 928,
+      "end_time": 932,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "y la jospiera de la puerta y hacer todo lo que tengo que hacer."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "fragmento-ininteligible"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "accion-directa"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "determinacion"
+        }
+      ],
+      "uuid": "d2104dbd-9c17-4359-b977-b5ac5c1c34b6"
+    },
+    {
+      "start_time": 931,
+      "end_time": 932,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Nada mÃ¡s."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cierre-del-discurso"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "fragmento-breve"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "testimonio"
+        }
+      ],
+      "uuid": "93594781-db48-411b-a719-e1cb81383257"
+    },
+    {
+      "start_time": 948,
+      "end_time": 951,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Los obreros de Insud obtienen su primer triunfo."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "triunfo-obrero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "narracion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "conflicto-laboral"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "INSUD"
+        }
+      ],
+      "uuid": "bcff1a70-94ac-435f-afc0-6e9701644fb4"
+    },
+    {
+      "start_time": 951,
+      "end_time": 961,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "La patronal del seÃ±or Hoshil, varÃ³n del estaÃ±o boliviano que amasÃ³ su fortuna con la sangre y el sudor de varias generaciones de sudamericanos, fue parcialmente derrotada."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "patronal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "derrota-parcial"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "origen-de-la-fortuna"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "Hoshil"
+        }
+      ],
+      "uuid": "22f6f99a-0c79-4f50-b3ba-d05c6e67b790"
+    },
+    {
+      "start_time": 962,
+      "end_time": 967,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "En Insud, el capitalismo no ha reparado en hacer peligrar la vida de los obreros."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "critica-al-capitalismo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "peligro-para-la-vida"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "salud-obrera"
+        }
+      ],
+      "uuid": "da32c2a6-b40a-463a-b667-029741a3048d"
+    },
+    {
+      "start_time": 966,
+      "end_time": 977,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Es que el capitalismo solo puede obtener sus ganancias explotando a los trabajadores, robÃ¡ndoles la parte de las utilidades que les corresponde."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "explotacion-obrera"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "apropiacion-de-utilidades"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ganancia-patronal"
+        }
+      ],
+      "uuid": "8cc00253-7571-4fca-a789-d65e816b6c2e"
+    },
+    {
+      "start_time": 977,
+      "end_time": 984,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Los obreros, a pesar de ser los verdaderos productores de las riquezas, no son los dueÃ±os de las mÃ¡quinas."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "propiedad-de-los-medios"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "trabajo-y-riqueza"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "clase-trabajadora"
+        }
+      ],
+      "uuid": "5f3832d0-1174-4e17-91d6-d28f13b2df33"
+    },
+    {
+      "start_time": 984,
+      "end_time": 988,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Los capitalistas, sÃ­."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "capitalistas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "contraste"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "fragmento-breve"
+        }
+      ],
+      "uuid": "00c88f4a-d89c-4870-9f41-eb0522489a5c"
+    },
+    {
+      "start_time": 987,
+      "end_time": 991,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Dejemos que expliquen cÃ³mo han llegado a conseguirlas."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "transicion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ironia"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "relato-didactico"
+        }
+      ],
+      "uuid": "c4cd8ef7-35f1-4a22-a3d3-bd352af52edb"
+    },
+    {
+      "start_time": 991,
+      "end_time": 994,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Mi familia tenÃ­a tierras."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "parabola-del-sombrero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "origen-del-capital"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "voz-del-capitalista"
+        }
+      ],
+      "uuid": "74230b97-3347-454d-be75-692167d45ffc"
+    },
+    {
+      "start_time": 993,
+      "end_time": 997,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "VendÃ­ las tierras y me comprÃ© una mÃ¡quina."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "compra-de-maquina"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "propiedad-de-los-medios"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "parabola-del-sombrero"
+        }
+      ],
+      "uuid": "a1182084-dfa7-45f7-92b7-19f4306f8249"
+    },
+    {
+      "start_time": 997,
+      "end_time": 999,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Contratea a un obrero."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "contratacion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "relacion-salarial"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "parabola-del-sombrero"
+        }
+      ],
+      "uuid": "7154b89d-b07b-41de-999e-ae053980eab3"
+    },
+    {
+      "start_time": 999,
+      "end_time": 1001,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "ComprÃ© la materia prima"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "materia-prima"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "proceso-productivo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "parabola-del-sombrero"
+        }
+      ],
+      "uuid": "c24a3244-a45f-4292-a18c-3a6329dfbce2"
+    },
+    {
+      "start_time": 1008,
+      "end_time": 1015,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Que fabricamos uno, dos, tres sombreros."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "produccion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "sombreros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "parabola-del-sombrero"
+        }
+      ],
+      "uuid": "9255849e-4c80-43a6-ab52-751803a5df94"
+    },
+    {
+      "start_time": 1014,
+      "end_time": 1019,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "DÃ­ un sombrero al obrero y los otros dos fueron para mÃ­."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "reparto-del-producto"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ganancia-patronal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "parabola-del-sombrero"
+        }
+      ],
+      "uuid": "4efca949-0953-4222-8960-c31046b7b01a"
+    },
+    {
+      "start_time": 1018,
+      "end_time": 1021,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Â¿Para quÃ© querÃ­as yo dos sombreros?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "pregunta-retorica"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "acumulacion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "parabola-del-sombrero"
+        }
+      ],
+      "uuid": "7323d3cd-5a82-4ece-91fb-206ac00b6c66"
+    },
+    {
+      "start_time": 1021,
+      "end_time": 1027,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "VendÃ­ un sombrero y comprÃ© otra mÃ¡quina y otro obrero..."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "reinversion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "crecimiento-del-capital"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "parabola-del-sombrero"
+        }
+      ],
+      "uuid": "fc7179b7-ecb2-4366-80a7-572cba4f9ab2"
+    },
+    {
+      "start_time": 1029,
+      "end_time": 1036,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Que lujeron dos, cuatro, seis sombreros."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "produccion-creciente"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "sombreros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "parabola-del-sombrero"
+        }
+      ],
+      "uuid": "88ce19aa-4e15-4b7d-88c6-b1d770e4031a"
+    },
+    {
+      "start_time": 1035,
+      "end_time": 1039,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Le di uno a cada obrero y nosotros cuatro."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "reparto-del-producto"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "desigualdad"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "parabola-del-sombrero"
+        }
+      ],
+      "uuid": "54801d76-9135-4804-86c2-7ad04f8e3de5"
+    },
+    {
+      "start_time": 1039,
+      "end_time": 1041,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Claro, fueron para mÃ­."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "apropiacion-de-utilidades"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ganancia-patronal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ironia"
+        }
+      ],
+      "uuid": "769dd936-ed6d-4693-ab6b-c635436460ef"
+    },
+    {
+      "start_time": 1041,
+      "end_time": 1042,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "El de la idea."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "justificacion-patronal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "parabola-del-sombrero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "fragmento-breve"
+        }
+      ],
+      "uuid": "7b6b29d2-8be2-4e19-864d-dacc07d70725"
+    },
+    {
+      "start_time": 1042,
+      "end_time": 1050,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "VendÃ­ otro sombrero, comprÃ© otra mÃ¡quina y al fin, aquÃ­ me tienen todos los contentos y nadie protesta."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "reinversion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "nadie-protesta"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cierre-de-la-parabola"
+        }
+      ],
+      "uuid": "18c5c78d-dec8-44ce-94fa-8f0358099256"
+    },
+    {
+      "start_time": 1050,
+      "end_time": 1056,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Yo creo que nosotros, los obreros, somos quienes tenemos que mandar adentro de la fÃ¡brica."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "control-obrero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "autogestion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "toma-de-posicion"
+        }
+      ],
+      "uuid": "60c72d9e-ca13-4968-a218-f01d2a7ad7d6"
+    },
+    {
+      "start_time": 1056,
+      "end_time": 1061,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "O sea, que no tenemos que esperar que los mande la patronal, digamos lo cierto."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "autonomia-obrera"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "patronal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "rechazo-de-la-tutela"
+        }
+      ],
+      "uuid": "cd7b95ea-6a23-491e-994e-3d8cb5779c0c"
+    },
+    {
+      "start_time": 1060,
+      "end_time": 1064,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "O sea, los patrones tenemos que hacer nosotros mismos los obreros."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "autogestion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "poder-obrero"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "audio-poco-claro"
+        }
+      ],
+      "uuid": "8d04a0d0-f236-4125-80f5-5d6ef8dd692e"
+    },
+    {
+      "start_time": 1063,
+      "end_time": 1070,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Tenemos que llegar a unirnos todos los compaÃ±eros, todos los obreros y ser nosotros quienes tengamos que mandar."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "unidad-obrera"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "union-de-companieros"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "control-obrero"
+        }
+      ],
+      "uuid": "b3653d3e-661a-40ae-ab8e-bd9bddfe3657"
+    },
+    {
+      "start_time": 1070,
+      "end_time": 1072,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "en fÃ¡brica."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "lugar-de-trabajo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "fragmento-incompleto"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "fabrica"
+        }
+      ],
+      "uuid": "0cc9d92c-0b00-4ff1-95c5-d5c9b83e4f06"
+    },
+    {
+      "start_time": 1071,
+      "end_time": 1078,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Bueno, la verdad que esto que llegÃ³ a terminar de decir es muy interesante, Â¿sabe por quÃ©?"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "valoracion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "comentario"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "dialogo"
+        }
+      ],
+      "uuid": "64da093c-f6ec-4bff-a2ce-26690ac36245"
+    },
+    {
+      "start_time": 1077,
+      "end_time": 1091,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Porque ahora los compaÃ±eros tomaron conciencia, tomaron conciencia que la patronal lo Ãºnico que le interesa es ganar mÃ¡s y mÃ¡s, pero no le interesa la vida de los compaÃ±eros o la vida del trabajador."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "conciencia-obrera"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ganancia-patronal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "vida-del-trabajador"
+        }
+      ],
+      "uuid": "1eb99510-bac8-4d1d-a10c-9a8d29746725"
+    },
+    {
+      "start_time": 1090,
+      "end_time": 1118,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Lo Ãºnico que le interesa es eso, el dinero y el dinero, pero ahora se va a terminar, porque acÃ¡ los compaÃ±eros ya saben que no se van a prestar mÃ¡s a los juegos de la compaÃ±Ã­a, porque acÃ¡ demasiado buenos son los compaÃ±eros, porque ellos venÃ­an y le pasaban la mano por sobre el hombro y le decÃ­a, hacemos una gauchada y hacemos el trabajo, pero la gauchada eso costÃ³ vida y eso se tiene que terminar."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "fin-de-la-complacencia"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "favores-a-la-empresa"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "costo-en-vidas"
+        }
+      ],
+      "uuid": "1724170b-6fd0-4d21-a1ba-00076d8c37e5"
+    },
+    {
+      "start_time": 1118,
+      "end_time": 1127,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Y ahora, de hoy adelante, se va a terminar porque ahora sabemos que la patronal... esta, de ahÃ­, eso es una patronal, la asesina."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "patronal-asesina"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "ruptura"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "conciencia-obrera"
+        }
+      ],
+      "uuid": "8a951525-473e-4cae-84cf-c0a2ccffc463"
+    },
+    {
+      "start_time": 1127,
+      "end_time": 1130,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Porque lo Ãºnico que le interesa es matar a la gente."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "acusacion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "interes-patronal"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "muertes-obreras"
+        }
+      ],
+      "uuid": "5fb6cacc-77db-4e78-b010-398f953add81"
+    },
+    {
+      "start_time": 1129,
+      "end_time": 1131,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Por eso que estamos hablando de la lucha."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "lucha"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "continuidad-de-la-lucha"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "transicion"
+        }
+      ],
+      "uuid": "eb61abfa-e805-4327-be3a-4a2bb205a411"
+    },
+    {
+      "start_time": 1130,
+      "end_time": 1138,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "La lucha tendrÃ¡ que seguir para que el sindicato, por ejemplo, haya verdaderos representantes del obrero."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "representacion-sindical"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "democracia-sindical"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "lucha-sindical"
+        }
+      ],
+      "uuid": "d172e8da-b936-4298-853a-693d65f68372"
+    },
+    {
+      "start_time": 1137,
+      "end_time": 1140,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Para que se cumple lo que se votÃ³ el 11 de marzo."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "voto-del-11-de-marzo"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "mandato-electoral"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "promesas-incumplidas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "11 de marzo"
+        }
+      ],
+      "uuid": "c29e00c4-fb5d-4656-a342-acbecfcd3ebf"
+    },
+    {
+      "start_time": 1139,
+      "end_time": 1144,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Porque toda la gente, todos los obreros, creo que votamos el 11 de marzo."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "participacion-electoral"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "clase-trabajadora"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "fecha"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "11 de marzo"
+        }
+      ],
+      "uuid": "89ee1084-2a00-4a75-8bb5-872e3a7689a4"
+    },
+    {
+      "start_time": 1143,
+      "end_time": 1146,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "No votamos esto, sino votamos una liberaciÃ³n."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "liberacion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "mandato-electoral"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "proyecto-politico"
+        }
+      ],
+      "uuid": "d2d1dbb9-9c69-400f-82a8-44a46973167c"
+    },
+    {
+      "start_time": 1146,
+      "end_time": 1150,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Que hasta ahora no se ha cumplido nada."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "incumplimiento"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "promesas-incumplidas"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "balance-politico"
+        }
+      ],
+      "uuid": "a3798d9a-c1f2-44e1-b228-e91f8aac648e"
+    },
+    {
+      "start_time": 1149,
+      "end_time": 1165,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Esperamos que con la lucha de nosotros, pero de las bases, que hay que formar una coordinadora, que se levanten las bases de fÃ¡bricas o de agrupaciones, sindicales, combativas o barrios, no sÃ©, como verdad."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "coordinadora"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "organizacion-de-base"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "agrupaciones-sindicales"
+        }
+      ],
+      "uuid": "8af3e55a-af14-45d4-be5d-ea60782a1d16"
+    },
+    {
+      "start_time": 1164,
+      "end_time": 1167,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Pero la lucha tiene que seguir adelante."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "continuidad-de-la-lucha"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "determinacion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "cierre-del-discurso"
+        }
+      ],
+      "uuid": "dc8ba4a4-d5ba-415d-87db-f9ee1906d9b4"
+    },
+    {
+      "start_time": 1167,
+      "end_time": 1174,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Hay un solo camino hacia la liberaciÃ³n."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "canto"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "camino-unico"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "liberacion"
+        }
+      ],
+      "uuid": "8ffb87f7-65ba-4284-90a9-0a29013163dd"
+    },
+    {
+      "start_time": 1175,
+      "end_time": 1180,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Unir al pueblo entero contra la explotaciÃ³n."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "unidad-popular"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "contra-la-explotacion"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "llamado-a-la-accion"
+        }
+      ],
+      "uuid": "e31d3ad2-7acb-4d56-8d18-769a77802b22"
+    },
+    {
+      "start_time": 1181,
+      "end_time": 1188,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Preparen ocasiones y la lucha sindical."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "lucha-sindical"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "audio-poco-claro"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "canto"
+        }
+      ],
+      "uuid": "5ab90b4e-a8f1-4b3f-872d-6919b56fd21f"
+    },
+    {
+      "start_time": 1187,
+      "end_time": 1193,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Y hagamos todos juntos la revoluciÃ³n social."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "revolucion-social"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "accion-colectiva"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "llamado-a-la-accion"
+        }
+      ],
+      "uuid": "4e6cfbb7-566d-4723-be87-a4bc4793f360"
+    },
+    {
+      "start_time": 1193,
+      "end_time": 1196,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Hay un solo camino."
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "camino-unico"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "canto"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "estribillo"
+        }
+      ],
+      "uuid": "2beea192-55ae-4dd6-97b0-892907d3090b"
+    },
+    {
+      "start_time": 1197,
+      "end_time": 1223,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Camino elemental Toda la casi obrera Contrae el pacto social Vayamos todos juntos Que juntos somos mÃ¡s DÃ­gan que si patrones Los vamos a reventar Los vamos a reventar Los vamos a reventar Los vamos a reventar"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "pacto-social"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "amenaza-a-los-patrones"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "enfrentamiento-de-clase"
+        }
+      ],
+      "uuid": "ef864ba2-1f7b-4365-bec6-0dc6720ab112"
+    },
+    {
+      "start_time": 1228,
+      "end_time": 1231,
+      "annotation": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Â¡No aparenta!"
+            }
+          ]
+        }
+      ],
+      "tags": [
+        {
+          "category": "_uncategorized_",
+          "tag": "cierre-del-registro"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "fragmento-breve"
+        },
+        {
+          "category": "_uncategorized_",
+          "tag": "error-de-transcripcion"
+        }
+      ],
+      "uuid": "26042f17-0377-4971-ae8b-69742dffed86"
+    }
+  ],
   "set": "Default",
   "event_id": "263d90b1-f402-4e68-a2d0-3bf334ec46ea",
   "source_id": "42d94675-74f2-45eb-b6bc-bcaf821222a5"
