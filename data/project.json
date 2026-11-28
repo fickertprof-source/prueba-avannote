@@ -1,21 +1,29 @@
 {
-  "users": [],
   "publish": {
-    "publishPagesApp": false,
-    "publishSHA": "",
-    "publishISODate": ""
+    "publish_pages_app": true,
+    "publish_static_site": false,
+    "publish_sha": "",
+    "publish_iso_date": "",
+    "include_slug_in_base": true
   },
+  "users": [],
   "project": {
-    "title": "Zora Neale Hurston’s Works Progress Administration Recordings",
-    "description": "",
-    "language": "",
-    "slug": "",
+    "github_org": "fickertprof-source",
+    "is_private": false,
+    "title": "Me matan si no trabajo y me matan si trabajo: La buelga obrera en la fabrica INSUD",
+    "description": "Documental de testimonios de obreros de la empresa INSUD, intoxicados con plomo (saturnismo). Narra un conflicto de más de tres meses con olla popular, tras el cual la empresa pagó seis quincenas adeudadas y reconoció la enfermedad. Se denuncia la complicidad de los médicos de la compañía, que negaban el diagnóstico. Hay datos de análisis (79 de 81 obreros intoxicados, dos muertes) y relatos de compañeros fallecidos. Incluye la movilización al Congreso del 29 de marzo de 1974 para pedir una ley, el homenaje a Ortega Peña y consignas y cantos. Una parábola de los sombreros explica la explotación capitalista. Cierra con llamados a la unidad obrera, al control de la fábrica por los trabajadores y a la “revolución social”. ",
+    "language": "et",
+    "slug": "prueba-avannote",
+    "creator": "fickertprof-source",
     "authors": "",
-    "mediaPlayer": "universal",
-    "autoPopulateHomePage": "true",
-    "additionalUsers": [],
-    "": {},
-    "createdAt": "",
-    "updatedAt": ""
+    "media_player": "avannotate",
+    "auto_populate_home_page": true,
+    "additional_users": [],
+    "tags": {
+      "tagGroups": [],
+      "tags": []
+    },
+    "created_at": "2026-11-28T12:42:07.204Z",
+    "updated_at": "2026-11-28T12:42:07.204Z"
   }
 }
